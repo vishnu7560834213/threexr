@@ -1,0 +1,10 @@
+*.tgz
+node_modules/
+*.log
+.vscode/
+my-app*
+test/
+.DS_Storenode_modules/
+.gitignore
+test/
+*.log
